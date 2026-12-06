@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智能出行Agent · 行程规划</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>智能出行Agent</h1>
+  <span class="sub">LangGraph 三Agent协作 · 高德景点 + 和风天气</span>
+  <button id="new-session">新对话</button>
+</header>
+<main>
+  <section id="chat-panel">
+    <div id="messages">
+      <div class="msg assistant">你好，我是出行规划助手。告诉我「去哪、玩几天、喜欢什么」，例如：<em>杭州两天，喜欢自然风光</em></div>
+    </div>
+    <form id="chat-form">
+      <input id="chat-input" placeholder="想去哪玩？" autocomplete="off">
+      <button type="submit" id="send-btn">发送</button>
+    </form>
+  </section>
+  <section id="result-panel">
+    <div id="itinerary"><p class="empty">行程会显示在这里</p></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
